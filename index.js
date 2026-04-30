@@ -90,6 +90,6 @@ app.use((err, req, res, next) => {
         error: err.message || "Internal Server Error"
     })
 })
-app.listen(3030, "localhost", (err) => {
+app.listen(3030, (err) => {
     console.log("The server is running on the port3030");
 })
