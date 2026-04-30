@@ -4,6 +4,7 @@ let app = express();
 app.use(express.json());
 
 let users1 = [];
+const PORT = process.env.PORT || 3000;
 
 let isEmptyUsername = (req, res, next) => {
     let users = req.body;
@@ -90,6 +91,6 @@ app.use((err, req, res, next) => {
         error: err.message || "Internal Server Error"
     })
 })
-app.listen(3030, (err) => {
+app.listen(PORT, (err) => {
     console.log("The server is running on the port3030");
 })
