@@ -6,6 +6,13 @@ app.use(express.json());
 let users1 = [];
 const PORT = process.env.PORT || 3000;
 
+app.get("/",(req,res,next)=>{
+    res.json({
+        success:true,
+        message:"Welcome to my first backend server deployment"
+    })
+})
+
 let isEmptyUsername = (req, res, next) => {
     let users = req.body;
     if (!(users.username)) {
